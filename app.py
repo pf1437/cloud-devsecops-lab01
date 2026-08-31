@@ -7,7 +7,7 @@ def saudacao(nome):
     return f"Olá, {nome}! Bem-vindo ao pipeline DevOps."
 
 def multiplicacao(a,b):
-    return a * b + 1 #Bug proposital
+    return a * b 
 
 if __name__ == "__main__":
     print(saudacao("ECDE"))
