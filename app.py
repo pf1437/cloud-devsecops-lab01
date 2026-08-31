@@ -9,6 +9,6 @@ def saudacao(nome):
 def multiplicacao(a,b):
     return a * b + 1 #Bug proposital
 
-if __name__ == "__main__"
+if __name__ == "__main__":
     print(saudacao("ECDE"))
     print(f"2 + 3 = {soma(2, 3)}")
